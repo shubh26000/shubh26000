@@ -65,21 +65,21 @@
 </div>
 
 <!-- PROJECTS:START -->
-<div align="center">
-<a href="https://github.com/shubh26000/dev-ops-lab"><img src="assets/project-dev-ops-lab.svg" alt="dev-ops-lab project card" width="49%"></a>
-<a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-"><img src="assets/project-fall-detection-system-aegis-ai.svg" alt="Aegis AI fall detection project card" width="49%"></a>
-</div>
+<table align="center" width="100%">
+<tr><td width="50%" valign="top"><strong><a href="https://github.com/shubh26000/dev-ops-lab">dev-ops-lab</a></strong><br><sub>Repository and source code.</sub><br><a href="https://github.com/shubh26000/dev-ops-lab">Open repository ↗</a></td><td width="50%" valign="top"><strong><a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-">fall-detection-system-aegis-ai-</a></strong><br><sub>just a mini project</sub><br><br><code>Java</code><br><a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-">Open repository ↗</a></td></tr>
+</table>
 <!-- PROJECTS:END -->
 
 <div align="center">
 
 ## GitHub Stats
 
+<a href="https://github.com/shubh26000"><img height="165" src="https://github-readme-stats.vercel.app/api?username=shubh26000&show_icons=true&hide_border=true&bg_color=0b0f1a,11162a&title_color=5fd4d0&text_color=cfd6e4&icon_color=d46a9f&ring_color=e8c468" alt="GitHub stats for shubh26000"></a>
 <a href="https://github.com/shubh26000"><img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shubh26000&hide_border=true&background=0b0f1a&ring=5fd4d0&fire=e8c468&currStreakLabel=d46a9f&sideLabels=cfd6e4&currStreakNum=ffffff&sideNums=ffffff&dates=cfd6e4" alt="GitHub contribution streak for shubh26000"></a>
 
 <br>
 
-<sub>Building consistently, one commit at a time.</sub>
+<a href="https://github.com/shubh26000"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubh26000&layout=compact&hide_border=true&bg_color=0b0f1a&title_color=5fd4d0&text_color=cfd6e4" alt="Most used languages for shubh26000"></a>
 
 ## Contribution Snake
 
