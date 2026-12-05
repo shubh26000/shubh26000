@@ -9,6 +9,7 @@ on:
     paths:
       - ".github/workflows/profile-stats.yml"
       - "scripts/generate_profile_stats.py"
+      - "README.md"
 
 permissions:
   contents: write
