@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+ <title id="title">Character sheet frame</title>
+ <desc id="desc">Decorative RPG profile frame with category markers and a muted cyan-to-magenta border.</desc>
+ <defs><linearGradient id="edge"><stop stop-color="#5fd4d0"/><stop offset=".58" stop-color="#5fd4d0" stop-opacity=".25"/><stop offset="1" stop-color="#d46a9f"/></linearGradient></defs>
+ <rect x="2" y="2" width="1196" height="146" rx="18" fill="#11162a" stroke="#344052"/>
+ <path d="M18 3h280" stroke="url(#edge)" stroke-width="3"/>
+ <text x="30" y="42" fill="#5fd4d0" font-family="monospace" font-size="14" letter-spacing="3">CHARACTER SHEET // ACTIVE PROFILE</text>
+ <path d="M30 60H1170" stroke="#cfd6e4" stroke-opacity=".12"/>
+ <text x="30" y="100" fill="#e8c468" font-family="monospace" font-size="13">BUILD PATH</text>
+ <text x="30" y="125" fill="#cfd6e4" font-family="monospace" font-size="15">ANDROID  /  AI + IoT  /  OPEN TO COLLABS</text>
+ <g transform="translate(790 50)" font-family="monospace">
+   <rect width="142" height="40" rx="8" fill="#0b0f1a" stroke="#5fd4d0" stroke-opacity=".45"/><text x="71" y="25" text-anchor="middle" fill="#5fd4d0" font-size="13">ANDROID</text>
+   <rect x="156" width="142" height="40" rx="8" fill="#0b0f1a" stroke="#d46a9f" stroke-opacity=".45"/><text x="227" y="25" text-anchor="middle" fill="#d46a9f" font-size="13">AI / IoT</text>
+   <rect x="312" width="83" height="40" rx="8" fill="#0b0f1a" stroke="#e8c468" stroke-opacity=".45"/><text x="353" y="25" text-anchor="middle" fill="#e8c468" font-size="13">CS</text>
+ </g>
+</svg>
+
