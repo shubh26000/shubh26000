@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="22" viewBox="0 0 1200 22" role="img" aria-label="Muted cyan and magenta HUD divider">
- <defs><linearGradient id="line"><stop stop-color="#5fd4d0" stop-opacity="0"/><stop offset=".2" stop-color="#5fd4d0" stop-opacity=".55"/><stop offset=".5" stop-color="#cfd6e4" stop-opacity=".3"/><stop offset=".82" stop-color="#d46a9f" stop-opacity=".6"/><stop offset="1" stop-color="#d46a9f" stop-opacity="0"/></linearGradient></defs>
- <path d="M0 11H1200" stroke="url(#line)" stroke-width="1.5"/><path d="M480 11H720" stroke="#e8c468" stroke-opacity=".22" stroke-width="4"/>
-</svg>
-
