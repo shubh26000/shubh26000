@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="220" viewBox="0 0 430 220" role="img" aria-labelledby="title desc">
+ <title id="title">Most used languages</title>
+ <desc id="desc">Top programming languages by bytes across public, non-fork repositories, refreshed daily.</desc>
+ <defs><linearGradient id="edge"><stop stop-color="#5fd4d0"/><stop offset="1" stop-color="#d46a9f"/></linearGradient></defs>
+ <rect x="2" y="2" width="426" height="216" rx="16" fill="#0b0f1a" stroke="#344052" stroke-width="2"/>
+ <path d="M20 3h180" stroke="url(#edge)" stroke-width="3"/>
+ <text x="20" y="39" fill="#5fd4d0" font-family="monospace" font-size="13" letter-spacing="1.2">LANGUAGES // PUBLIC REPOS</text>
+ <g transform="translate(20 77)">
+  <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text>
+  <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
+  <rect x="126" y="2" width="190" height="10" rx="5" fill="#f1e05a"/>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">80.9%</text>
+ </g> <g transform="translate(20 103)">
+  <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Java</text>
+  <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
+  <rect x="126" y="2" width="25" height="10" rx="5" fill="#b07219"/>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">10.6%</text>
+ </g> <g transform="translate(20 129)">
+  <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">CSS</text>
+  <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
+  <rect x="126" y="2" width="14" height="10" rx="5" fill="#563d7c"/>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">6.1%</text>
+ </g> <g transform="translate(20 155)">
+  <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">C++</text>
+  <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
+  <rect x="126" y="2" width="3" height="10" rx="5" fill="#f34b7d"/>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">1.3%</text>
+ </g> <g transform="translate(20 181)">
+  <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">HTML</text>
+  <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
+  <rect x="126" y="2" width="2" height="10" rx="5" fill="#e34c26"/>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">0.8%</text>
+ </g>
+ <text x="408" y="205" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="9" letter-spacing=".8">DAILY SYNC</text>
+</svg>

@@ -87,12 +87,12 @@
 
 ## GitHub Stats
 
-<a href="https://github.com/shubh26000"><img height="165" src="https://github-readme-stats.vercel.app/api?username=shubh26000&show_icons=true&hide_border=true&bg_color=0b0f1a,11162a&title_color=5fd4d0&text_color=cfd6e4&icon_color=d46a9f&ring_color=e8c468" alt="GitHub stats for shubh26000"></a>
+<a href="https://github.com/shubh26000"><img width="49%" src="assets/profile-stats.svg" alt="Public GitHub repositories, stars, and followers for shubh26000"></a>
 <a href="https://github.com/shubh26000"><img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shubh26000&hide_border=true&background=0b0f1a&ring=5fd4d0&fire=e8c468&currStreakLabel=d46a9f&sideLabels=cfd6e4&currStreakNum=ffffff&sideNums=ffffff&dates=cfd6e4" alt="GitHub contribution streak for shubh26000"></a>
 
 <br>
 
-<a href="https://github.com/shubh26000"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubh26000&layout=compact&hide_border=true&bg_color=0b0f1a&title_color=5fd4d0&text_color=cfd6e4" alt="Most used languages for shubh26000"></a>
+<a href="https://github.com/shubh26000"><img width="49%" src="assets/top-languages.svg" alt="Most used languages across public repositories for shubh26000"></a>
 
 ## Contribution Snake
 
