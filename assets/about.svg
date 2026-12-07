@@ -93,10 +93,10 @@
     <g font-family="'Fira Code',Consolas,monospace" font-size="13.5" fill="#cfd6e4">
       <text x="235" y="137" class="plain">Shubham Pandey<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.355;.356;1" dur="18s" repeatCount="indefinite"/></text>
       <text x="235" y="160" class="plain">shubh26000<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.388;.389;1" dur="18s" repeatCount="indefinite"/></text>
-      <text x="235" y="183" class="plain">CS Undergrad / Android Developer<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.421;.422;1" dur="18s" repeatCount="indefinite"/></text>
+      <text x="235" y="183" class="plain">CS Undergrad / Android &amp; Browser Developer<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.421;.422;1" dur="18s" repeatCount="indefinite"/></text>
       <text x="235" y="206" class="plain">Bangalore, India<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.454;.455;1" dur="18s" repeatCount="indefinite"/></text>
-      <text x="235" y="229" class="plain">Java / Python / Android / AI/ML<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.488;.489;1" dur="18s" repeatCount="indefinite"/></text>
-      <text x="235" y="252" class="plain">Aegis AI: IoT fall detection + emergency SOS<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.521;.522;1" dur="18s" repeatCount="indefinite"/></text>
+      <text x="235" y="229" class="plain">Java / JavaScript / Electron / Android / AI/ML<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.488;.489;1" dur="18s" repeatCount="indefinite"/></text>
+      <text x="235" y="252" class="plain">Dino Browser + Aegis Care<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.521;.522;1" dur="18s" repeatCount="indefinite"/></text>
       <text x="235" y="275" class="plain">AI/ML / on-device ML / sensor fusion<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.555;.556;1" dur="18s" repeatCount="indefinite"/></text>
       <text x="235" y="298" class="plain">Open to collabs<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.588;.589;1" dur="18s" repeatCount="indefinite"/></text>
     </g>

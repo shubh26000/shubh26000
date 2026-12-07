@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import html
 import json
 import os
 from pathlib import Path
@@ -14,7 +13,7 @@ from urllib.request import Request, urlopen
 START_MARKER = "<!-- PROJECTS:START -->"
 END_MARKER = "<!-- PROJECTS:END -->"
 README = Path("README.md")
-MAX_PROJECTS = 4
+FEATURED_PROJECTS = ["dino-browser", "fall-detection-system-aegis-ai-"]
 API_BASE = "https://api.github.com"
 
 
@@ -70,47 +69,30 @@ def eligible_repositories(owner: str, repos: list[dict[str, object]]) -> list[di
             continue
         selected.append(repo)
 
-    selected.sort(key=lambda repo: str(repo.get("updated_at", "")), reverse=True)
-    return selected[:MAX_PROJECTS]
+    selected = [repo for repo in selected if str(repo.get("name", "")).casefold() in FEATURED_PROJECTS]
+    selected.sort(key=lambda repo: FEATURED_PROJECTS.index(str(repo.get("name", "")).casefold()))
+    return selected
 
 
-def safe_text(value: object, default: str = "") -> str:
-    text = " ".join(str(value or "").split())
-    return html.escape(text or default, quote=True)
+def project_cards(repos: list[dict[str, object]]) -> str:
+    names = {str(repo.get("name", "")).casefold() for repo in repos}
+    if not set(FEATURED_PROJECTS).issubset(names):
+        return '<p align="center"><sub>The featured projects will appear here when both repositories are public.</sub></p>'
 
-
-def project_cards(owner: str, repos: list[dict[str, object]]) -> str:
-    if not repos:
-        return '<p align="center"><sub>No public projects to feature yet.</sub></p>'
-
-    cells = []
-    for repo in repos:
-        name = str(repo.get("name", "Repository"))
-        href = f"https://github.com/{quote(owner, safe='')}/{quote(name, safe='')}"
-        display_name = safe_text(name, "Repository")
-        description = safe_text(repo.get("description"), "Repository and source code.")
-        language = safe_text(repo.get("language"))
-        topics = repo.get("topics")
-        tags = [safe_text(topic) for topic in topics if isinstance(topic, str)] if isinstance(topics, list) else []
-        if language:
-            tags.insert(0, language)
-        tags = list(dict.fromkeys(tag for tag in tags if tag))[:4]
-        stack = " · ".join(f"<code>{tag}</code>" for tag in tags)
-        stack_line = f"<br><br>{stack}" if stack else ""
-        safe_href = html.escape(href, quote=True)
-        cells.append(
-            f'<td width="50%" valign="top"><strong><a href="{safe_href}">{display_name}</a></strong>'
-            f"<br><sub>{description}</sub>{stack_line}<br>"
-            f'<a href="{safe_href}">Open repository ↗</a></td>'
-        )
-
-    rows = []
-    for index in range(0, len(cells), 2):
-        row = cells[index : index + 2]
-        if len(row) == 1:
-            row[0] = row[0].replace('<td width="50%"', '<td width="100%" colspan="2"', 1)
-        rows.append("<tr>" + "".join(row) + "</tr>")
-    return '<table align="center" width="100%">\n' + "\n".join(rows) + "\n</table>"
+    projects = {
+        "dino-browser": '''<td width="50%" valign="top">
+      <h3><a href="https://github.com/shubh26000/dino-browser">Dino Browser</a></h3>
+      <p>A Windows desktop browser built with Electron and Chromium, featuring tabbed browsing, privacy controls, and a custom browser interface.</p>
+      <p><img src="https://img.shields.io/badge/JavaScript-08A6DE?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Electron-08A6DE?style=flat-square&logo=electron&logoColor=white" alt="Electron"> <img src="https://img.shields.io/badge/Chromium-08A6DE?style=flat-square&logo=googlechrome&logoColor=white" alt="Chromium"> <img src="https://img.shields.io/badge/Node.js-8250DF?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></p>
+    </td>''',
+        "fall-detection-system-aegis-ai-": '''<td width="50%" valign="top">
+      <h3><a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-">Aegis Care</a></h3>
+      <p>A fall detection and emergency alert system combining an ESP8266 and MPU6050 wearable with an Android companion app and a Gemini-powered assistant.</p>
+      <p><img src="https://img.shields.io/badge/ESP8266-08A6DE?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"> <img src="https://img.shields.io/badge/MPU6050-08A6DE?style=flat-square&logo=arduino&logoColor=white" alt="MPU6050"> <img src="https://img.shields.io/badge/Android-08A6DE?style=flat-square&logo=android&logoColor=white" alt="Android"> <img src="https://img.shields.io/badge/Java-8250DF?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Gemini_API-8250DF?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"></p>
+    </td>''',
+    }
+    selected = [projects[name] for name in FEATURED_PROJECTS]
+    return '<table>\n  <tr>\n    ' + "\n    ".join(selected) + '\n  </tr>\n</table>'
 
 
 def main() -> None:
@@ -127,7 +109,7 @@ def main() -> None:
         raise RuntimeError("Project markers are out of order")
 
     repos = eligible_repositories(owner, fetch_repositories(owner))
-    updated = readme[:start] + "\n" + project_cards(owner, repos) + "\n" + readme[end:]
+    updated = readme[:start] + "\n" + project_cards(repos) + "\n" + readme[end:]
     if updated != readme:
         README.write_text(updated, encoding="utf-8", newline="\n")
         print(f"Updated featured projects with {len(repos)} public repositories.")

@@ -18,7 +18,7 @@
     <path d="M26 76H1174M26 80H1174" stroke="#5fd4d0" stroke-opacity=".08" stroke-width="1"><animate attributeName="opacity" values=".25;.65;.25" dur="8s" repeatCount="indefinite"/></path>
     <text x="78" y="151" fill="#5fd4d0" font-family="monospace" font-size="16" letter-spacing="5">NIGHT CITY // PERSONAL PROFILE</text>
     <text x="76" y="222" fill="#ffffff" font-family="Arial, sans-serif" font-weight="700" font-size="58">Shubham Pandey</text>
-    <g clip-path="url(#typing)"><text x="80" y="272" fill="#cfd6e4" font-family="monospace" font-size="20">&gt; <tspan fill="#e8c468">Android Engineer // AI + IoT</tspan></text></g>
+    <g clip-path="url(#typing)"><text x="80" y="272" fill="#cfd6e4" font-family="monospace" font-size="20">&gt; <tspan fill="#e8c468">Android + Browser Developer // AI + IoT</tspan></text></g>
     <text x="80" y="272" fill="#5fd4d0" font-family="monospace" font-size="20">
       <animate attributeName="opacity" values="1;1;.88;1" dur="7s" repeatCount="indefinite"/>
       _
