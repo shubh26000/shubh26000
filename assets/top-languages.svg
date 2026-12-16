@@ -9,12 +9,12 @@
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text>
   <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
   <rect x="126" y="2" width="117" height="10" rx="5" fill="#f1e05a"/>
-  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">49.9%</text>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">49.8%</text>
  </g> <g transform="translate(20 103)">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Kotlin</text>
   <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
   <rect x="126" y="2" width="91" height="10" rx="5" fill="#a97bff"/>
-  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">38.7%</text>
+  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">38.8%</text>
  </g> <g transform="translate(20 129)">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Java</text>
   <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
@@ -23,7 +23,7 @@
  </g> <g transform="translate(20 155)">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">CSS</text>
   <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
-  <rect x="126" y="2" width="9" height="10" rx="5" fill="#563d7c"/>
+  <rect x="126" y="2" width="8" height="10" rx="5" fill="#563d7c"/>
   <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">3.6%</text>
  </g> <g transform="translate(20 181)">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">C++</text>
