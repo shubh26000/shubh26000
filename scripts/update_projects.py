@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import os
 from pathlib import Path
@@ -67,18 +68,18 @@ def eligible_repositories(owner: str, repos: list[dict[str, object]]) -> list[di
             continue
         if repo.get("disabled") is True:
             continue
-        selected.append(repo)
+        name = str(repo.get("name") or "")
+        if not name or full_name.casefold() != f"{owner}/{name}".casefold():
+            continue
+        if name.casefold() in FEATURED_PROJECTS or "featured" in (repo.get("topics") or []):
+            selected.append(repo)
 
-    selected = [repo for repo in selected if str(repo.get("name", "")).casefold() in FEATURED_PROJECTS]
-    selected.sort(key=lambda repo: FEATURED_PROJECTS.index(str(repo.get("name", "")).casefold()))
+    selected.sort(key=lambda repo: str(repo.get("created_at") or ""), reverse=True)
     return selected
 
 
 def project_cards(repos: list[dict[str, object]]) -> str:
     names = {str(repo.get("name", "")).casefold() for repo in repos}
-    if not set(FEATURED_PROJECTS).issubset(names):
-        return '<p align="center"><sub>The featured projects will appear here when both repositories are public.</sub></p>'
-
     projects = {
         "dino-browser": '''<td width="50%" valign="top">
       <a href="https://github.com/shubh26000/dino-browser"><img src="assets/browser.svg" width="100%" alt="Dino Browser"></a>
@@ -93,8 +94,23 @@ def project_cards(repos: list[dict[str, object]]) -> str:
       <a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-">Explore Aegis Care ↗</a>
     </td>''',
     }
-    selected = [projects[name] for name in FEATURED_PROJECTS]
-    return '<table>\n  <tr>\n    ' + "\n    ".join(selected) + '\n  </tr>\n</table>'
+    selected = [projects[name] for name in FEATURED_PROJECTS if name in names]
+    blocks = []
+    if selected:
+        blocks.append('<table>\n  <tr>\n    ' + "\n    ".join(selected) + '\n  </tr>\n</table>')
+    rows = []
+    for repo in repos:
+        name = str(repo["name"])
+        if name.casefold() in FEATURED_PROJECTS:
+            continue
+        url = "https://github.com/" + quote(str(repo["full_name"]), safe="/")
+        description = html.escape(" ".join(str(repo.get("description") or "").split()))
+        language = html.escape(str(repo.get("language") or ""))
+        rows.append(f'  <tr><td><a href="{url}"><strong>{html.escape(name)}</strong></a></td>'
+                    f'<td>{description}</td><td>{language}</td></tr>')
+    if rows:
+        blocks.append("### More featured projects\n\n<table>\n" + "\n".join(rows) + "\n</table>")
+    return "\n\n".join(blocks)
 
 
 def main() -> None:

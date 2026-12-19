@@ -1,13 +1,20 @@
 <img src="assets/skyline.svg" width="100%" alt="Shubham Pandey · Android and desktop developer · Bengaluru, India">
 
 <p align="center">
-  <a href="#projects">Projects</a> &nbsp; / &nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp; / &nbsp;
-  <a href="#activity">Activity</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/shubham-pandey-a6b40b342/">LinkedIn ↗</a>
+  <a href="#about"><img src="assets/nav-about.svg" alt="About" height="34"></a>
+  <a href="#projects"><img src="assets/nav-projects.svg" alt="Projects" height="34"></a>
+  <a href="#skills"><img src="assets/nav-skills.svg" alt="Skills" height="34"></a>
+  <a href="#contact"><img src="assets/nav-contact.svg" alt="Contact" height="34"></a>
 </p>
 
-I’m **Shubham**, a computer science student in Bengaluru. I build desktop and Android apps with JavaScript, Electron, Kotlin and Jetpack Compose. I also work with motion sensors and microcontrollers.
+<p align="center"><em>“Wake up, Samurai. We have a city to code.”</em></p>
+
+## About
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/about-static.svg">
+  <img src="assets/about.svg" alt="Shubham Pandey, CS undergraduate in Bengaluru. I build Dino Browser and Aegis Care, study on-device ML and sensor fusion, and welcome collaborations." width="100%">
+</picture>
 
 ## Projects
 
@@ -30,7 +37,17 @@ I’m **Shubham**, a computer science student in Bengaluru. I build desktop and 
 </table>
 <!-- PROJECTS:END -->
 
-## Toolkit
+## Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,electron,nodejs,java,kotlin,androidstudio,python,arduino,firebase,git,github,vscode,linux&amp;theme=dark&amp;perline=7" alt="Developer tools and languages">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android_Development-1c2030?style=flat-square&amp;logo=android&amp;logoColor=8abbbd" alt="Android development">
+  <img src="https://img.shields.io/badge/Electron_%2B_Chromium-1c2030?style=flat-square&amp;logo=electron&amp;logoColor=deb18b" alt="Electron and Chromium">
+  <img src="https://img.shields.io/badge/Embedded_Systems-1c2030?style=flat-square&amp;logo=arduino&amp;logoColor=d08c98" alt="Embedded systems">
+</p>
 
 | Area | What I use |
 | --- | --- |
@@ -39,8 +56,6 @@ I’m **Shubham**, a computer science student in Bengaluru. I build desktop and 
 | Sensors & AI | Python, Arduino, ESP8266, MPU6050, Gemini API |
 | Development | Git, GitHub, Linux, VS Code |
 
-I’m exploring **on-device machine learning** and **sensor fusion** for detecting patterns in motion data.
-
 ## Activity
 
 <p align="center">
@@ -48,8 +63,9 @@ I’m exploring **on-device machine learning** and **sensor fusion** for detecti
   <img width="49%" src="assets/top-languages.svg" alt="Languages by code size across my public repositories">
 </p>
 
-<details>
-<summary>Contribution snake and coding streak</summary>
+<p align="center"><img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=shubh26000&amp;hide_border=true&amp;background=11131e&amp;ring=83b5b6&amp;fire=deb18b&amp;currStreakLabel=d08c98&amp;sideLabels=d0d3df&amp;currStreakNum=e5e1db&amp;sideNums=e5e1db&amp;dates=adb4c8" alt="GitHub contribution streak"></p>
+
+### Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubh26000/shubh26000/output/github-contribution-grid-snake-dark.svg">
@@ -57,10 +73,12 @@ I’m exploring **on-device machine learning** and **sensor fusion** for detecti
   <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/shubh26000/shubh26000/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=shubh26000&amp;hide_border=true&amp;background=11131e&amp;ring=83b5b6&amp;fire=deb18b&amp;currStreakLabel=d08c98&amp;sideLabels=d0d3df&amp;currStreakNum=e5e1db&amp;sideNums=e5e1db&amp;dates=adb4c8" alt="GitHub contribution streak"></p>
-
-</details>
-
 ## Contact
 
-Open to collaborations on browsers, Android apps and wearables. [Email me](mailto:1ds24cb053@dsce.edu.in) or [connect on LinkedIn](https://www.linkedin.com/in/shubham-pandey-a6b40b342/).
+<p align="center"><strong>Find me in Night City</strong></p>
+<p align="center">
+  <a href="https://github.com/shubh26000"><img src="https://img.shields.io/badge/GitHub-171b29?style=for-the-badge&amp;logo=github&amp;logoColor=8abbbd" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/shubham-pandey-a6b40b342/"><img src="https://img.shields.io/badge/LinkedIn-171b29?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:1ds24cb053@dsce.edu.in"><img src="https://img.shields.io/badge/Email-171b29?style=for-the-badge&amp;logo=gmail&amp;logoColor=d08c98" alt="Email"></a>
+</p>
+<p align="center"><sub>Keep your signal clean. Keep your people close. See you on the other side of the Blackwall.</sub></p>
