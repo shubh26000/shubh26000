@@ -15,12 +15,12 @@ API = "https://api.github.com"
 ASSETS = Path("assets")
 LANGUAGE_COLORS = {
     "C": "#8b949e",
-    "C++": "#f34b7d",
-    "CSS": "#563d7c",
+    "C++": "#8b9cba",
+    "CSS": "#82b4b8",
     "HTML": "#e34c26",
-    "Java": "#b07219",
-    "JavaScript": "#f1e05a",
-    "Kotlin": "#a97bff",
+    "Java": "#cf8996",
+    "JavaScript": "#deb18b",
+    "Kotlin": "#a49bc5",
     "Python": "#3572a5",
     "Shell": "#89e051",
     "TypeScript": "#3178c6",
@@ -86,28 +86,29 @@ def fetch_language_totals(username: str, repositories: list[dict[str, object]]) 
 
 def profile_stats_svg(repositories: int, stars: int, followers: int) -> str:
     panels = (
-        ("PUBLIC REPOSITORIES", repositories, "#5fd4d0"),
-        ("STARS EARNED", stars, "#e8c468"),
-        ("FOLLOWERS", followers, "#d46a9f"),
+        ("REPOSITORIES", repositories, "#8abbbd"),
+        ("STARS", stars, "#deb18b"),
+        ("FOLLOWERS", followers, "#d08c98"),
     )
     items = []
     for index, (label, value, accent) in enumerate(panels):
         x = 20 + index * 164
         items.append(
-            f''' <g transform="translate({x} 66)">
-  <rect width="154" height="88" rx="12" fill="#11162a" stroke="#344052"/>
-  <text x="77" y="34" text-anchor="middle" fill="#93a2b9" font-family="monospace" font-size="10" letter-spacing=".5">{label}</text>
-  <text x="77" y="72" text-anchor="middle" fill="{accent}" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">{value:,}</text>
+            f''' <g transform="translate({x} 80)">
+  <rect width="154" height="116" rx="0" fill="#1c2030" stroke="#344052"/>
+  <text x="77" y="40" text-anchor="middle" fill="#b3bbcc" font-family="monospace" font-size="11" letter-spacing=".5">{label}</text>
+  <text x="77" y="90" text-anchor="middle" fill="{accent}" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700">{value:,}</text>
  </g>'''
         )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="180" viewBox="0 0 520 180" role="img" aria-labelledby="title desc">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="266" viewBox="0 0 520 266" role="img" aria-labelledby="title desc">
  <title id="title">GitHub public profile stats</title>
  <desc id="desc">{repositories} public repositories, {stars} stars earned, and {followers} followers. Refreshed daily from GitHub's public API.</desc>
- <defs><linearGradient id="edge"><stop stop-color="#5fd4d0"/><stop offset="1" stop-color="#d46a9f"/></linearGradient></defs>
- <rect x="2" y="2" width="516" height="176" rx="16" fill="#0b0f1a" stroke="#344052" stroke-width="2"/>
+ <defs><linearGradient id="edge"><stop stop-color="#8abbbd"/><stop offset="1" stop-color="#d08c98"/></linearGradient></defs>
+ <rect x="2" y="2" width="516" height="262" rx="0" fill="#11131e" stroke="#344052" stroke-width="2"/>
  <path d="M20 3h180" stroke="url(#edge)" stroke-width="3"/>
- <text x="20" y="38" fill="#5fd4d0" font-family="monospace" font-size="13" letter-spacing="1.4">GITHUB STATS // PUBLIC DATA</text>
+ <text x="20" y="38" fill="#8abbbd" font-family="monospace" font-size="13" letter-spacing="1.4">GITHUB  /  PUBLIC ACTIVITY</text>
 {''.join(items)}
+ <text x="493" y="248" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11" letter-spacing="1">DAILY SYNC</text>
 </svg>
 '''
 
@@ -121,26 +122,26 @@ def top_languages_svg(language_totals: dict[str, int]) -> str:
         safe_language = html.escape(language)
         percentage = byte_count / total * 100 if total else 0
         width = max(2, round(235 * percentage / 100))
-        color = LANGUAGE_COLORS.get(language, "#5fd4d0")
+        color = LANGUAGE_COLORS.get(language, "#8abbbd")
         rows.append(
             f''' <g transform="translate(20 {y})">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">{safe_language}</text>
-  <rect x="126" y="2" width="235" height="10" rx="5" fill="#253346"/>
-  <rect x="126" y="2" width="{width}" height="10" rx="5" fill="{color}"/>
-  <text x="385" y="12" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="11">{percentage:.1f}%</text>
+  <rect x="126" y="2" width="235" height="10" rx="0" fill="#253346"/>
+  <rect x="126" y="2" width="{width}" height="10" rx="0" fill="{color}"/>
+  <text x="385" y="12" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11">{percentage:.1f}%</text>
  </g>'''
         )
     if not rows:
-        rows.append(' <text x="260" y="125" text-anchor="middle" fill="#93a2b9" font-family="Segoe UI,Arial,sans-serif" font-size="14">No public language data yet</text>')
+        rows.append(' <text x="260" y="125" text-anchor="middle" fill="#b3bbcc" font-family="Segoe UI,Arial,sans-serif" font-size="14">No public language data yet</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="430" height="220" viewBox="0 0 430 220" role="img" aria-labelledby="title desc">
  <title id="title">Most used languages</title>
  <desc id="desc">Top programming languages by bytes across public, non-fork repositories, refreshed daily.</desc>
- <defs><linearGradient id="edge"><stop stop-color="#5fd4d0"/><stop offset="1" stop-color="#d46a9f"/></linearGradient></defs>
- <rect x="2" y="2" width="426" height="216" rx="16" fill="#0b0f1a" stroke="#344052" stroke-width="2"/>
+ <defs><linearGradient id="edge"><stop stop-color="#8abbbd"/><stop offset="1" stop-color="#d08c98"/></linearGradient></defs>
+ <rect x="2" y="2" width="426" height="216" rx="0" fill="#11131e" stroke="#344052" stroke-width="2"/>
  <path d="M20 3h180" stroke="url(#edge)" stroke-width="3"/>
- <text x="20" y="39" fill="#5fd4d0" font-family="monospace" font-size="13" letter-spacing="1.2">LANGUAGES // PUBLIC REPOS</text>
+ <text x="20" y="39" fill="#8abbbd" font-family="monospace" font-size="13" letter-spacing="1.2">LANGUAGES  /  BYTES</text>
 {''.join(rows)}
- <text x="408" y="205" text-anchor="end" fill="#93a2b9" font-family="monospace" font-size="9" letter-spacing=".8">DAILY SYNC</text>
+ <text x="408" y="205" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="9" letter-spacing=".8">DAILY SYNC</text>
 </svg>
 '''
 

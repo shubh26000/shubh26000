@@ -1,21 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="180" viewBox="0 0 520 180" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="266" viewBox="0 0 520 266" role="img" aria-labelledby="title desc">
  <title id="title">GitHub public profile stats</title>
  <desc id="desc">10 public repositories, 2 stars earned, and 4 followers. Refreshed daily from GitHub's public API.</desc>
- <defs><linearGradient id="edge"><stop stop-color="#5fd4d0"/><stop offset="1" stop-color="#d46a9f"/></linearGradient></defs>
- <rect x="2" y="2" width="516" height="176" rx="16" fill="#0b0f1a" stroke="#344052" stroke-width="2"/>
+ <defs><linearGradient id="edge"><stop stop-color="#8abbbd"/><stop offset="1" stop-color="#d08c98"/></linearGradient></defs>
+ <rect x="2" y="2" width="516" height="262" rx="0" fill="#11131e" stroke="#344052" stroke-width="2"/>
  <path d="M20 3h180" stroke="url(#edge)" stroke-width="3"/>
- <text x="20" y="38" fill="#5fd4d0" font-family="monospace" font-size="13" letter-spacing="1.4">GITHUB STATS // PUBLIC DATA</text>
- <g transform="translate(20 66)">
-  <rect width="154" height="88" rx="12" fill="#11162a" stroke="#344052"/>
-  <text x="77" y="34" text-anchor="middle" fill="#93a2b9" font-family="monospace" font-size="10" letter-spacing=".5">PUBLIC REPOSITORIES</text>
-  <text x="77" y="72" text-anchor="middle" fill="#5fd4d0" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">10</text>
- </g> <g transform="translate(184 66)">
-  <rect width="154" height="88" rx="12" fill="#11162a" stroke="#344052"/>
-  <text x="77" y="34" text-anchor="middle" fill="#93a2b9" font-family="monospace" font-size="10" letter-spacing=".5">STARS EARNED</text>
-  <text x="77" y="72" text-anchor="middle" fill="#e8c468" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">2</text>
- </g> <g transform="translate(348 66)">
-  <rect width="154" height="88" rx="12" fill="#11162a" stroke="#344052"/>
-  <text x="77" y="34" text-anchor="middle" fill="#93a2b9" font-family="monospace" font-size="10" letter-spacing=".5">FOLLOWERS</text>
-  <text x="77" y="72" text-anchor="middle" fill="#d46a9f" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">4</text>
+ <text x="20" y="38" fill="#8abbbd" font-family="monospace" font-size="13" letter-spacing="1.4">GITHUB  /  PUBLIC ACTIVITY</text>
+ <g transform="translate(20 80)">
+  <rect width="154" height="116" rx="0" fill="#1c2030" stroke="#344052"/>
+  <text x="77" y="40" text-anchor="middle" fill="#b3bbcc" font-family="monospace" font-size="11" letter-spacing=".5">REPOSITORIES</text>
+  <text x="77" y="90" text-anchor="middle" fill="#8abbbd" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700">10</text>
+ </g> <g transform="translate(184 80)">
+  <rect width="154" height="116" rx="0" fill="#1c2030" stroke="#344052"/>
+  <text x="77" y="40" text-anchor="middle" fill="#b3bbcc" font-family="monospace" font-size="11" letter-spacing=".5">STARS</text>
+  <text x="77" y="90" text-anchor="middle" fill="#deb18b" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700">2</text>
+ </g> <g transform="translate(348 80)">
+  <rect width="154" height="116" rx="0" fill="#1c2030" stroke="#344052"/>
+  <text x="77" y="40" text-anchor="middle" fill="#b3bbcc" font-family="monospace" font-size="11" letter-spacing=".5">FOLLOWERS</text>
+  <text x="77" y="90" text-anchor="middle" fill="#d08c98" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700">4</text>
  </g>
+ <text x="493" y="248" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11" letter-spacing="1">DAILY SYNC</text>
 </svg>

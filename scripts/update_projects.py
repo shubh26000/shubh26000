@@ -81,14 +81,16 @@ def project_cards(repos: list[dict[str, object]]) -> str:
 
     projects = {
         "dino-browser": '''<td width="50%" valign="top">
-      <h3><a href="https://github.com/shubh26000/dino-browser">Dino Browser</a></h3>
-      <p>A Windows desktop browser built with Electron and Chromium, featuring tabbed browsing, privacy controls, and a custom browser interface.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-08A6DE?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Electron-08A6DE?style=flat-square&logo=electron&logoColor=white" alt="Electron"> <img src="https://img.shields.io/badge/Chromium-08A6DE?style=flat-square&logo=googlechrome&logoColor=white" alt="Chromium"> <img src="https://img.shields.io/badge/Node.js-8250DF?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></p>
+      <a href="https://github.com/shubh26000/dino-browser"><img src="assets/browser.svg" width="100%" alt="Dino Browser"></a>
+      <p>My browser for Windows, with previews for Android and Apple silicon Macs. Choose what to block on each site, swipe between pages and tune audio with a ten-band equalizer.</p>
+      <p><code>Electron</code> <code>JavaScript</code> <code>Kotlin</code></p>
+      <a href="https://github.com/shubh26000/dino-browser">Explore Dino Browser ↗</a> · <a href="https://github.com/shubh26000/dino-browser#readme">Watch demo</a>
     </td>''',
         "fall-detection-system-aegis-ai-": '''<td width="50%" valign="top">
-      <h3><a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-">Aegis Care</a></h3>
-      <p>A fall detection and emergency alert system combining an ESP8266 and MPU6050 wearable with an Android companion app and a Gemini-powered assistant.</p>
-      <p><img src="https://img.shields.io/badge/ESP8266-08A6DE?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"> <img src="https://img.shields.io/badge/MPU6050-08A6DE?style=flat-square&logo=arduino&logoColor=white" alt="MPU6050"> <img src="https://img.shields.io/badge/Android-08A6DE?style=flat-square&logo=android&logoColor=white" alt="Android"> <img src="https://img.shields.io/badge/Java-8250DF?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Gemini_API-8250DF?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"></p>
+      <a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-"><img src="assets/aegis.svg" width="100%" alt="Aegis Care"></a>
+      <p>A wearable that detects possible falls and sends emergency alerts. I paired a motion sensor with an Android companion app and a Gemini-powered assistant.</p>
+      <p><code>ESP8266</code> <code>MPU6050</code> <code>Java</code></p>
+      <a href="https://github.com/shubh26000/fall-detection-system-aegis-ai-">Explore Aegis Care ↗</a>
     </td>''',
     }
     selected = [projects[name] for name in FEATURED_PROJECTS]
