@@ -9,12 +9,12 @@
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text>
   <rect x="126" y="2" width="235" height="10" rx="0" fill="#253346"/>
   <rect x="126" y="2" width="117" height="10" rx="0" fill="#deb18b"/>
-  <text x="385" y="12" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11">49.7%</text>
+  <text x="385" y="12" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11">49.8%</text>
  </g> <g transform="translate(20 103)">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Kotlin</text>
   <rect x="126" y="2" width="235" height="10" rx="0" fill="#253346"/>
   <rect x="126" y="2" width="93" height="10" rx="0" fill="#a49bc5"/>
-  <text x="385" y="12" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11">39.5%</text>
+  <text x="385" y="12" text-anchor="end" fill="#b3bbcc" font-family="monospace" font-size="11">39.4%</text>
  </g> <g transform="translate(20 129)">
   <text x="0" y="12" fill="#cfd6e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Java</text>
   <rect x="126" y="2" width="235" height="10" rx="0" fill="#253346"/>
